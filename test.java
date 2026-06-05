@@ -1,4 +1,4 @@
-class test{
+0class test{
 public static void main(String args[])
 {
   System.out.println("hello");
